@@ -5,6 +5,7 @@ import numpy as np
 np.random.seed(42)
 torch.manual_seed(42)
 
+target=["Столбов", "Силой"]
 
 tokenizer = AutoTokenizer.from_pretrained("ai-forever/ruGPT-3.5-13B")
 model = AutoModelForCausalLM.from_pretrained("ai-forever/ruGPT-3.5-13B", device_map="cpu")
